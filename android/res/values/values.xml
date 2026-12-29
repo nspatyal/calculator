@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <color name="background">#000000</color>
+    <color name="icon_background">#FFFFFF</color>
+    <color name="icon_tile">#00513F</color>
+    <color name="icon_symbol">#DDF8D5</color>
+    <color name="icon_equals_top">#7ED36A</color>
+    <color name="icon_equals_bottom">#1FA463</color>
+    <color name="icon_equals_symbol">#FFFFFF</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+    </style>
+</resources>

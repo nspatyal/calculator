@@ -1,0 +1,9 @@
+target/
+build/
+*.keystore
+*.jks
+
+# Never commit signing keys
+password.txt
+*.p12
+__pycache__/

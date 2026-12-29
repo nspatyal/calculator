@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app itself is always dark; only its icon changes. -->
+<resources>
+    <color name="icon_background">#0D1613</color>
+    <color name="icon_tile">#12664F</color>
+    <color name="icon_symbol">#DDF8D5</color>
+    <color name="icon_equals_top">#A5EB8A</color>
+    <color name="icon_equals_bottom">#3CC97C</color>
+    <color name="icon_equals_symbol">#06281E</color>
+</resources>

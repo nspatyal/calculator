@@ -1,0 +1,27 @@
+[package]
+name = "calculator"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+
+[lib]
+name = "calculator"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "glow", "android-native-activity"] }
+
+[target.'cfg(target_os = "android")'.dependencies]
+android_logger = "0.15"
+jni = "0.22.5"
+log = "0.4"
+winit = { version = "0.30", default-features = false, features = ["android-native-activity"] }
+
+[dev-dependencies]
+egui_kittest = { version = "0.38.1", features = ["wgpu", "snapshot"] }
+
+[profile.release]
+opt-level = "s"
+strip = true
+codegen-units = 4
